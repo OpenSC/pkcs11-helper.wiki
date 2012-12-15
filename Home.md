@@ -1,1 +1,1 @@
-Welcome to the pkcs11-helper wiki!
+[[PKCS#11 helper module|https://github.com/OpenSC/OpenSC/wiki/pkcs11-helper]]
