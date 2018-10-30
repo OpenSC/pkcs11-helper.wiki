@@ -14,4 +14,5 @@ make
 make install
 #+BEGIN_EXAMPLE
 
-Note: to compile kermit, on a wide range of different systems, you just have to type `make $target` (eg. `make linux`).
+Note: to compile kermit, on a wide range of different systems, 
+you just have to type `make $target` (eg. `make linux`).
