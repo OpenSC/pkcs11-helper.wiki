@@ -1,0 +1,17 @@
+#+BEGIN_EXAMPLE
+#!/bin/bash -e
+cd /usr/local/src/pkcs11-helper
+git clean -dfx
+libtoolize
+autoreconf --install
+aclocal
+automake --add-missing
+autoconf
+CFLAGS='-I/usr/local/include' \
+LDFLAGS='-L/usr/local/lib' \
+./configure --prefix=/usr/local
+make
+make install
+#+BEGIN_EXAMPLE
+
+Note: to compile kermit, on a wide range of different systems, you just have to type `make $target` (eg. `make linux`).
